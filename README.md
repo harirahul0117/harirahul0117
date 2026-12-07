@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Hari Rahul
 - 👀 I’m interested in ...Cyber Security Roles
-- 🌱 I’m currently learning ...Cyber Security
+- 🌱 I’m currently developing the project " DFIR - a portable kit "
 - 💞️ I’m looking to collaborate on ...projects
 - 📫 How to reach me ...pashamharirahul384@gmail.com
 
